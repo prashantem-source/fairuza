@@ -1,3 +1,4 @@
+import Link from "next/link";
 const nav = ["Home", "Videos", "Live", "Messages", "Communities", "Discover", "Business", "Creator Studio"];
 
 const features = [
@@ -11,11 +12,11 @@ export default function Home() {
   return (
     <main>
       <header className="topbar">
-        <a className="brand" href="/" aria-label="FAIRUZA home">
+        <Link className="brand" href="/" aria-label="FAIRUZA home">
           <span className="brand-mark">F</span><span>FAIRUZA</span>
-        </a>
-        <nav aria-label="Main navigation">{nav.map((item) => <a key={item} href="#explore">{item}</a>)}</nav>
-        <a className="login-link" href="/login">Log in <span>↗</span></a>
+        </Link>
+        <nav aria-label="Main navigation">{nav.map((item) => <Link key={item} href="#explore">{item}</Link>)}</nav>
+        <Link className="login-link" href="/login">Log in <span>↗</span></Link>
       </header>
 
       <section className="hero">
@@ -24,8 +25,8 @@ export default function Home() {
         <h1>One world.<br /><span>Every connection.</span></h1>
         <p className="hero-copy">A place to discover, connect and create. Share your world, find your people and turn what you love into something more.</p>
         <div className="hero-actions" id="join">
-          <a className="primary-button" href="/register">Get started <span>↗</span></a>
-          <a className="secondary-button" href="#explore">Explore FAIRUZA <span>↓</span></a>
+          <Link className="primary-button" href="/register">Get started <span>↗</span></Link>
+          <Link className="secondary-button" href="#explore">Explore FAIRUZA <span>↓</span></Link>
         </div>
         <div className="hero-foot"><span>CONNECT WITHOUT LIMITS</span><span>CREATE WITH PURPOSE</span><span>GROW TOGETHER</span></div>
       </section>
@@ -39,9 +40,9 @@ export default function Home() {
       <section className="closing">
         <div className="section-kicker">YOUR NEXT CHAPTER STARTS HERE</div>
         <h2>Make room for<br /><span>what’s next.</span></h2>
-        <a className="primary-button" href="mailto:hello@fairuza.com?subject=FAIRUZA%20early%20access">Join the journey <span>↗</span></a>
+        <Link className="primary-button" href="mailto:hello@fairuza.com?subject=FAIRUZA%20early%20access">Join the journey <span>↗</span></Link>
       </section>
-      <footer><a className="brand" href="/"><span className="brand-mark">F</span><span>FAIRUZA</span></a><span>© {new Date().getFullYear()} FAIRUZA. Built for everyone.</span><a href="mailto:hello@fairuza.com">Contact</a></footer>
+      <footer><Link className="brand" href="/"><span className="brand-mark">F</span><span>FAIRUZA</span></Link><span>© {new Date().getFullYear()} FAIRUZA. Built for everyone.</span><Link href="mailto:hello@fairuza.com">Contact</Link></footer>
     </main>
   );
 }
