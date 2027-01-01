@@ -15,7 +15,7 @@ export default function Home() {
           <span className="brand-mark">F</span><span>FAIRUZA</span>
         </a>
         <nav aria-label="Main navigation">{nav.map((item) => <a key={item} href="#explore">{item}</a>)}</nav>
-        <a className="login-link" href="#join">Log in <span>↗</span></a>
+        <a className="login-link" href="/login">Log in <span>↗</span></a>
       </header>
 
       <section className="hero">
@@ -24,7 +24,7 @@ export default function Home() {
         <h1>One world.<br /><span>Every connection.</span></h1>
         <p className="hero-copy">A place to discover, connect and create. Share your world, find your people and turn what you love into something more.</p>
         <div className="hero-actions" id="join">
-          <a className="primary-button" href="mailto:hello@fairuza.com?subject=FAIRUZA%20early%20access">Get started <span>↗</span></a>
+          <a className="primary-button" href="/register">Get started <span>↗</span></a>
           <a className="secondary-button" href="#explore">Explore FAIRUZA <span>↓</span></a>
         </div>
         <div className="hero-foot"><span>CONNECT WITHOUT LIMITS</span><span>CREATE WITH PURPOSE</span><span>GROW TOGETHER</span></div>
