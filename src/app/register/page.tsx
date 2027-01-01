@@ -1,3 +1,4 @@
+import Link from "next/link";
 "use client";
 
 import { useState } from "react";
@@ -17,7 +18,7 @@ export default function RegisterPage() {
   }
 
   return <main className="auth-page">
-    <a className="brand" href="/"><span className="brand-mark">F</span><span>FAIRUZA</span></a>
+    <Link className="brand" href="/"><span className="brand-mark">F</span><span>FAIRUZA</span></Link>
     <section className="auth-card">
       <div className="section-kicker">CREATE YOUR ACCOUNT</div>
       <h1>Your world<br/><span>starts here.</span></h1>
@@ -35,8 +36,8 @@ export default function RegisterPage() {
       </form>
       {notice && <p className="auth-notice" role="status">{notice}</p>}
       <p className="auth-legal">By continuing, you agree to FAIRUZA’s Terms and Privacy Policy. Email and mobile verification will both be required.</p>
-      <p className="auth-switch">Already have an account? <a href="/login">Log in</a></p>
-      <a className="back-link" href="/">← Back to FAIRUZA</a>
+      <p className="auth-switch">Already have an account? <Link href="/login">Log in</Link></p>
+      <Link className="back-link" href="/">← Back to FAIRUZA</Link>
     </section>
   </main>;
 }
