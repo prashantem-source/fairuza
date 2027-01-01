@@ -1,3 +1,4 @@
+import Link from "next/link";
 "use client";
 
 import { useState } from "react";
@@ -11,7 +12,7 @@ export default function LoginPage() {
     setNotice("Login service is not connected yet. No credentials have been sent or stored.");
   }
   return <main className="auth-page">
-    <a className="brand" href="/"><span className="brand-mark">F</span><span>FAIRUZA</span></a>
+    <Link className="brand" href="/"><span className="brand-mark">F</span><span>FAIRUZA</span></Link>
     <section className="auth-card">
       <div className="section-kicker">WELCOME BACK</div>
       <h1>Sign in to<br/><span>your world.</span></h1>
@@ -24,8 +25,8 @@ export default function LoginPage() {
         <button className="primary-button auth-submit" type="submit">Log in <span>↗</span></button>
       </form>
       {notice && <p className="auth-notice" role="status">{notice}</p>}
-      <p className="auth-switch">New to FAIRUZA? <a href="/register">Create an account</a></p>
-      <a className="back-link" href="/">← Back to FAIRUZA</a>
+      <p className="auth-switch">New to FAIRUZA? <Link href="/register">Create an account</Link></p>
+      <Link className="back-link" href="/">← Back to FAIRUZA</Link>
     </section>
   </main>;
 }
