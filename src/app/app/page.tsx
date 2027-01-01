@@ -1,5 +1,7 @@
 "use client";
 
+import "./workspace.css";
+
 import Link from "next/link";
 import { useMemo, useState } from "react";
 
