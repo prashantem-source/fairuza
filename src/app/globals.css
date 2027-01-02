@@ -100,3 +100,41 @@ footer .brand-logo{width:48px;height:48px}
 .orbital-emblem > i,.orbital-emblem > b{z-index:3;width:5px;height:5px;background:#ff8589;box-shadow:0 0 12px #ff4b52}
 @media(max-width:900px){.hero-art{width:48vw;right:1%;top:19%}.orbital-emblem .meaning{min-width:62px}.orbital-emblem .meaning b{width:27px;height:27px;font-size:11px}.orbital-emblem .meaning small{font-size:8px}}
 @media(max-width:560px){.hero-art{width:82vw;right:-13%;top:37%;opacity:.9}.orbital-emblem .meaning{min-width:54px;gap:3px}.orbital-emblem .meaning b{width:22px;height:22px;font-size:9px}.orbital-emblem .meaning small{font-size:7px}.orbital-core strong{font-size:13px}.orbital-core small{font-size:5px}}
+
+
+/* Final orbital polish: simple luminous dots, evenly spaced value labels. */
+.orbital-emblem .meaning{gap:7px;min-width:88px}
+.orbital-emblem .meaning b{
+  position:relative;width:13px;height:13px;min-width:13px;
+  border:1px solid #ff9296;border-radius:50%;
+  background:radial-gradient(circle,#fff 0%,#ff9a9e 20%,#e33a45 48%,#72131d 100%);
+  color:transparent!important;font-size:0!important;
+  box-shadow:0 0 9px #ff5b66,0 0 22px #e3313b66;
+}
+.orbital-emblem .meaning b:before{content:none!important}
+.orbital-emblem .meaning b:after{content:"";position:absolute;inset:3px;border-radius:50%;background:#fff;opacity:.9;filter:blur(.4px)}
+.orbital-emblem .meaning small{font-size:10px;line-height:1.25;letter-spacing:.015em}
+.meaning-1{left:50%;top:10%}
+.meaning-2{left:78%;top:25%}
+.meaning-3{left:78%;top:72%}
+.meaning-4{left:50%;top:91%}
+.meaning-5{left:22%;top:72%}
+.meaning-6{left:22%;top:25%}
+.meaning-7{left:50%;top:10%}
+@media(max-width:900px){
+ .orbital-emblem .meaning{min-width:72px;gap:5px}
+ .orbital-emblem .meaning small{font-size:8px}
+ .orbital-emblem .meaning b{width:11px;height:11px;min-width:11px}
+}
+@media(max-width:560px){
+ .orbital-emblem .meaning{min-width:58px;gap:3px}
+ .orbital-emblem .meaning small{font-size:7px}
+ .orbital-emblem .meaning b{width:9px;height:9px;min-width:9px}
+ .meaning-1{left:50%;top:10%}
+ .meaning-2{left:78%;top:25%}
+ .meaning-3{left:78%;top:72%}
+ .meaning-4{left:50%;top:91%}
+ .meaning-5{left:22%;top:72%}
+ .meaning-6{left:22%;top:25%}
+ .meaning-7{left:50%;top:10%}
+}
