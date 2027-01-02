@@ -138,3 +138,36 @@ footer .brand-logo{width:48px;height:48px}
  .meaning-6{left:22%;top:25%}
  .meaning-7{left:50%;top:10%}
 }
+
+
+/* Explicit final override: orbital markers are dots only, never initials or stars. */
+.orbital-emblem .meaning b{
+  display:block!important;position:relative!important;
+  width:10px!important;height:10px!important;min-width:10px!important;
+  padding:0!important;margin:0 auto!important;
+  border:0!important;border-radius:50%!important;
+  background:#ff737b!important;
+  color:transparent!important;font-size:0!important;line-height:0!important;
+  box-shadow:0 0 7px 2px #ff5965aa,0 0 17px 4px #e3313b66!important;
+}
+.orbital-emblem .meaning b::before,
+.orbital-emblem .meaning b::after{content:none!important;display:none!important}
+.orbital-emblem .meaning{gap:8px!important;min-width:96px!important}
+.orbital-emblem .meaning small{display:block!important;white-space:nowrap!important;font-size:10px!important;line-height:1.3!important}
+.meaning-1{left:50%!important;top:10%!important}
+.meaning-2{left:79%!important;top:25%!important}
+.meaning-3{left:79%!important;top:70%!important}
+.meaning-4{left:50%!important;top:91%!important}
+.meaning-5{left:21%!important;top:70%!important}
+.meaning-6{left:21%!important;top:25%!important}
+.meaning-7{left:50%!important;top:10%!important}
+@media(max-width:900px){
+ .orbital-emblem .meaning{min-width:75px!important;gap:5px!important}
+ .orbital-emblem .meaning small{font-size:8px!important}
+ .orbital-emblem .meaning b{width:8px!important;height:8px!important;min-width:8px!important}
+}
+@media(max-width:560px){
+ .orbital-emblem .meaning{min-width:58px!important;gap:4px!important}
+ .orbital-emblem .meaning small{font-size:7px!important}
+ .orbital-emblem .meaning b{width:7px!important;height:7px!important;min-width:7px!important}
+}
