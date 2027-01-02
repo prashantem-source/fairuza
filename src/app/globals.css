@@ -406,3 +406,34 @@ footer .brand-logo{width:48px;height:48px}
  .earth-globe-texture,.earth-routes path{animation:none!important}
  .earth-travel-lights{display:none}
 }
+
+
+/* Homepage composition correction: keep the Earth on the right and clear of the headline. */
+.hero{isolation:isolate;min-height:690px}
+.hero-content{z-index:5;position:relative}
+.hero-bottom{z-index:6}
+.hero-art{z-index:4}
+.earth-network{
+ left:auto!important;right:0!important;bottom:0!important;
+ width:62%!important;height:330px!important;
+ mask-image:linear-gradient(to bottom,transparent 0%,#000 18%,#000 100%)!important;
+}
+.earth-globe{
+ left:auto!important;right:4%!important;bottom:-430px!important;
+ transform:none!important;width:720px!important;height:720px!important;
+}
+.earth-globe-texture{filter:saturate(.68) brightness(.42) contrast(1.16)!important}
+.earth-globe:before{
+ background:radial-gradient(ellipse at 50% 35%,transparent 30%,#02050b55 67%,#010205f0 100%),
+ linear-gradient(115deg,#02050b99 0%,transparent 52%,#d84b5820 78%,#ff737b3a 100%)!important;
+}
+.earth-routes path{stroke-width:1!important;opacity:.48!important}
+.earth-route-points circle{r:3}
+@media(max-width:900px){
+ .earth-network{width:68%!important;height:260px!important}
+ .earth-globe{right:-90px!important;bottom:-385px!important;width:620px!important;height:620px!important}
+}
+@media(max-width:560px){
+ .earth-network{width:100%!important;height:210px!important;opacity:.52!important}
+ .earth-globe{right:-210px!important;bottom:-355px!important;width:520px!important;height:520px!important}
+}
