@@ -327,3 +327,25 @@ footer .brand-logo{width:48px;height:48px}
   stroke-width:1.35!important;
   filter:drop-shadow(0 0 8px #f04a5844)!important;
 }
+
+
+/* Approved FAIRUZA hero composition — final authoritative overrides. */
+.hero-art{width:min(39vw,500px);right:5.5%;top:8%;z-index:4}
+.orbital-emblem{width:100%;height:100%;aspect-ratio:1;overflow:visible}
+.orbital-emblem .meaning{position:absolute;z-index:6;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;min-width:92px;transform:translate(-50%,-50%);text-align:center;white-space:nowrap}
+.orbital-emblem .meaning b{display:block!important;width:9px!important;height:9px!important;min-width:9px!important;margin:0!important;border:0!important;border-radius:50%!important;background:#ff858b!important;clip-path:none!important;color:transparent!important;font-size:0!important;line-height:0!important;box-shadow:0 0 8px 2px #ff6972aa,0 0 19px 5px #e3313b70!important}
+.orbital-emblem .meaning b:before,.orbital-emblem .meaning b:after{content:none!important;display:none!important}
+.orbital-emblem .meaning small{display:block!important;font:600 10px 'DM Sans',sans-serif!important;line-height:1.25!important;letter-spacing:.015em!important;color:#fff!important;text-shadow:0 1px 8px #000,0 0 12px #e3313b55}
+.meaning-1{left:50%!important;top:10%!important}
+.meaning-2{left:81.3%!important;top:25.2%!important}
+.meaning-3{left:89%!important;top:59.5%!important}
+.meaning-4{left:67.4%!important;top:85.2%!important}
+.meaning-5{left:32.6%!important;top:85.2%!important}
+.meaning-6{left:11%!important;top:59.5%!important}
+.meaning-7{left:18.7%!important;top:25.2%!important}
+.earth-network{height:285px;bottom:0;opacity:.96}
+.earth-continents .continent{fill:#9f343b;fill-opacity:.48;stroke:#d85a62;stroke-opacity:.32;stroke-width:1.2}
+.earth-connections path{fill:none;stroke:#ff6872;stroke-width:1.35;stroke-opacity:.78;stroke-linecap:round;filter:drop-shadow(0 0 4px #e52c35)}
+.earth-nodes circle{fill:#fff;stroke:#ff6b75;stroke-width:2;filter:drop-shadow(0 0 6px #ff5360)}
+@media(max-width:900px){.hero-art{width:48vw;right:1%;top:19%}.orbital-emblem .meaning{min-width:70px;gap:5px}.orbital-emblem .meaning small{font-size:8px!important}.orbital-emblem .meaning b{width:8px!important;height:8px!important;min-width:8px!important}}
+@media(max-width:560px){.hero-art{width:82vw;right:-13%;top:37%;opacity:.9}.orbital-emblem .meaning{min-width:56px;gap:4px}.orbital-emblem .meaning small{font-size:7px!important}.orbital-emblem .meaning b{width:7px!important;height:7px!important;min-width:7px!important}}
