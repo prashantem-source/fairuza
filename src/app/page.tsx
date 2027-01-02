@@ -47,23 +47,43 @@ export default function Home() {
         <div className="cosmic-meteors" aria-hidden="true"><i /><i /><i /><i /></div>
         <div className="earth-network" aria-hidden="true">
           <div className="earth-glow" />
-          <svg viewBox="0 0 1440 300" preserveAspectRatio="none">
+          <svg viewBox="0 0 1440 330" preserveAspectRatio="none">
             <defs>
-              <linearGradient id="earthArc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stopColor="#4b1016" stopOpacity="0"/><stop offset=".5" stopColor="#ff5962"/><stop offset="1" stopColor="#4b1016" stopOpacity="0"/></linearGradient>
-              <radialGradient id="earthFill"><stop offset="0" stopColor="#5c1119" stopOpacity=".38"/><stop offset="1" stopColor="#070707" stopOpacity="0"/></radialGradient>
-              <filter id="earthBlur"><feGaussianBlur stdDeviation="10"/></filter>
+              <radialGradient id="globeSurface" cx="50%" cy="18%" r="82%">
+                <stop offset="0" stopColor="#3b1016" stopOpacity=".62"/>
+                <stop offset=".62" stopColor="#16090c" stopOpacity=".42"/>
+                <stop offset="1" stopColor="#070707" stopOpacity=".08"/>
+              </radialGradient>
+              <linearGradient id="globeRim" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0" stopColor="#e83b48" stopOpacity="0"/>
+                <stop offset=".5" stopColor="#ff737b" stopOpacity=".9"/>
+                <stop offset="1" stopColor="#e83b48" stopOpacity="0"/>
+              </linearGradient>
+              <clipPath id="globeClip"><ellipse cx="720" cy="318" rx="650" ry="275"/></clipPath>
+              <filter id="globeGlow"><feGaussianBlur stdDeviation="9"/></filter>
             </defs>
-            <path className="earth-horizon" d="M-40 270 Q720 -170 1480 270 L1480 330 L-40 330Z" fill="url(#earthFill)"/>
-            <path className="earth-rim" d="M-40 270 Q720 -170 1480 270" fill="none" stroke="url(#earthArc)" strokeWidth="3"/>
-            <path className="earth-rim-soft" d="M-40 270 Q720 -170 1480 270" fill="none" stroke="#f33b49" strokeWidth="14" opacity=".22" filter="url(#earthBlur)"/>
-            <g className="earth-connections" fill="none" stroke="#e94350" strokeWidth="1.15">
-              <path d="M180 238 Q340 48 520 216"/><path d="M520 216 Q700 28 850 198"/><path d="M850 198 Q1040 50 1240 230"/>
-              <path d="M300 180 Q610 265 850 198"/><path d="M520 216 Q900 300 1240 230"/><path d="M180 238 Q720 10 1240 230"/>
+            <ellipse cx="720" cy="318" rx="650" ry="275" fill="url(#globeSurface)" stroke="url(#globeRim)" strokeWidth="2.2"/>
+            <ellipse className="earth-rim-soft" cx="720" cy="318" rx="650" ry="275" fill="none" stroke="#f04450" strokeWidth="12" opacity=".18" filter="url(#globeGlow)"/>
+            <g clipPath="url(#globeClip)" className="earth-grid">
+              <path d="M70 318H1370 M130 235Q720 370 1310 235 M220 155Q720 305 1220 155 M330 80Q720 215 1110 80" />
+              <path d="M720 40Q440 150 440 590 M720 40Q570 150 570 590 M720 40Q870 150 870 590 M720 40Q1000 150 1000 590" />
+              <g className="earth-connections">
+                <path d="M190 266Q365 115 530 238T860 210T1250 265"/>
+                <path d="M300 180Q500 280 700 170T1120 190"/>
+                <path d="M460 290Q690 95 930 260T1190 220"/>
+                <path d="M220 225Q720 25 1210 230"/>
+              </g>
+              <g className="earth-nodes">
+                <circle cx="190" cy="266" r="3"/><circle cx="300" cy="180" r="2.5"/><circle cx="530" cy="238" r="3.5"/>
+                <circle cx="700" cy="170" r="3"/><circle cx="860" cy="210" r="3.5"/><circle cx="930" cy="260" r="2.5"/>
+                <circle cx="1120" cy="190" r="3"/><circle cx="1250" cy="265" r="3"/>
+              </g>
+              <g className="earth-packets">
+                <circle r="3"><animateMotion dur="7s" repeatCount="indefinite" path="M190 266Q365 115 530 238T860 210T1250 265"/></circle>
+                <circle r="2.7"><animateMotion dur="8.5s" begin="-2.8s" repeatCount="indefinite" path="M300 180Q500 280 700 170T1120 190"/></circle>
+                <circle r="2.6"><animateMotion dur="9s" begin="-4s" repeatCount="indefinite" path="M220 225Q720 25 1210 230"/></circle>
+              </g>
             </g>
-            <g className="earth-nodes">
-              <circle cx="180" cy="238" r="3"/><circle cx="300" cy="180" r="2.5"/><circle cx="520" cy="216" r="4"/><circle cx="700" cy="135" r="2.5"/><circle cx="850" cy="198" r="4"/><circle cx="1040" cy="145" r="2.5"/><circle cx="1240" cy="230" r="3"/>
-            </g>
-            <g className="earth-packets"><circle r="3"><animateMotion dur="5.5s" repeatCount="indefinite" path="M180 238 Q340 48 520 216"/></circle><circle r="2.6"><animateMotion dur="6.8s" begin="-2s" repeatCount="indefinite" path="M520 216 Q700 28 850 198"/></circle><circle r="2.8"><animateMotion dur="7.2s" begin="-3s" repeatCount="indefinite" path="M850 198 Q1040 50 1240 230"/></circle><circle r="2.5"><animateMotion dur="8s" begin="-1s" repeatCount="indefinite" path="M180 238 Q720 10 1240 230"/></circle></g>
           </svg>
         </div>
         <div className="hero-bottom"><span>01 / A CONNECTED WORLD</span><span>MADE FOR EVERY SIDE OF YOU</span><span>SCROLL TO DISCOVER ↓</span></div>
