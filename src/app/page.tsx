@@ -14,8 +14,7 @@ export default function Home() {
     <main>
       <header className="topbar">
         <Link className="brand" href="/" aria-label="FAIRUZA home">
-          <span className="brand-seal" aria-hidden="true"><span>F</span></span>
-          <span className="brand-name">FAIRUZA</span>
+          <img className="brand-logo" src="/fairuza-final-logo.webp" alt="FAIRUZA" />
         </Link>
         <nav aria-label="Main navigation">{nav.map((item) => <Link key={item} href="#experience">{item}</Link>)}</nav>
         <div className="top-actions"><Link className="login-link" href="/login">Log in</Link><Link className="nav-cta" href="/register">Join FAIRUZA <span>↗</span></Link></div>
@@ -33,12 +32,7 @@ export default function Home() {
           </div>
           <div className="hero-proof"><span className="proof-line" /><span>CREATE · CONNECT · DISCOVER · GROW</span></div>
         </div>
-        <div className="hero-art" aria-hidden="true">
-          <div className="art-halo" /><div className="art-ring ring-a" /><div className="art-ring ring-b" />
-          <div className="art-core"><span className="art-star">✦</span><span className="art-f">F</span><span className="art-caption">YOUR WORLD, TOGETHER</span></div>
-          <span className="orbit-dot dot-a" /><span className="orbit-dot dot-b" /><span className="orbit-dot dot-c" />
-          <div className="art-label label-top">CREATIVITY, UNLIMITED</div><div className="art-label label-bottom">WELCOME TO FAIRUZA</div>
-        </div>
+        <div className="hero-art"><img className="hero-logo" src="/fairuza-final-logo.webp" alt="FAIRUZA official emblem" /></div>
         <div className="hero-bottom"><span>01 / A CONNECTED WORLD</span><span>MADE FOR EVERY SIDE OF YOU</span><span>SCROLL TO DISCOVER ↓</span></div>
       </section>
 
@@ -55,7 +49,7 @@ export default function Home() {
       </section>
 
       <section className="closing"><div className="section-kicker">YOUR NEXT CHAPTER STARTS HERE</div><h2>Find your world.<br /><em>Make it yours.</em></h2><Link className="primary-button" href="/register">Get started with FAIRUZA <span>↗</span></Link></section>
-      <footer><Link className="brand" href="/"><span className="brand-seal" aria-hidden="true"><span>F</span></span><span className="brand-name">FAIRUZA</span></Link><span>© {new Date().getFullYear()} FAIRUZA. Built for everyone.</span><div><Link href="/login">Log in</Link><Link href="mailto:hello@fairuza.com">Contact</Link></div></footer>
+      <footer><Link className="brand" href="/"><img className="brand-logo footer-brand-logo" src="/fairuza-final-logo.webp" alt="FAIRUZA" /></Link><span>© {new Date().getFullYear()} FAIRUZA. Built for everyone.</span><div><Link href="/login">Log in</Link><Link href="mailto:hello@fairuza.com">Contact</Link></div></footer>
     </main>
   );
 }

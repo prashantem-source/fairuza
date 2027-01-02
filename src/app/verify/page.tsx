@@ -32,7 +32,7 @@ function VerifyForm() {
   }
 
   return <main className="auth-page">
-    <Link className="brand" href="/"><span className="brand-mark">F</span><span>FAIRUZA</span></Link>
+    <Link className="brand" href="/"><img className="brand-logo auth-brand-logo" src="/fairuza-final-logo.webp" alt="FAIRUZA" /></Link>
     <section className="auth-card">
       <div className="section-kicker">SECURE ACCOUNT ACTIVATION</div>
       <h1>Verify your<br/><span>FAIRUZA account.</span></h1>

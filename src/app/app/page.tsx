@@ -50,7 +50,7 @@ export default function AppPage(){
  const filtered=useMemo(()=>sections.filter(s=>s[1].toLowerCase().includes(query.toLowerCase())||s[2].toLowerCase().includes(query.toLowerCase())),[query]);
  return <main className="workspace">
   <aside className="workspace-sidebar">
-   <Link className="workspace-brand" href="/"><span className="brand-seal"><span>F</span></span><span>FAIRUZA</span></Link>
+   <Link className="workspace-brand" href="/"><img className="brand-logo workspace-brand-logo" src="/fairuza-final-logo.webp" alt="FAIRUZA" /></Link>
    <div className="workspace-label">YOUR PLATFORM</div>
    <label className="workspace-search"><span>⌕</span><input value={query} onChange={e=>setQuery(e.target.value)} placeholder="Find a section"/></label>
    <nav className="workspace-nav" aria-label="FAIRUZA sections">{filtered.map(s=><button key={s[0]} className={active===s[0]?"selected":""} onClick={()=>setActive(s[0])}><span className="workspace-icon">{s[3]}</span><span>{s[1]}</span>{active===s[0]&&<i/>}</button>)}</nav>

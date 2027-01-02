@@ -18,7 +18,7 @@ export default function RegisterPage() {
   finally {setBusy(false);}
  }
  return <main className="auth-page">
-  <Link className="brand" href="/"><span className="brand-mark">F</span><span>FAIRUZA</span></Link>
+  <Link className="brand" href="/"><img className="brand-logo auth-brand-logo" src="/fairuza-final-logo.webp" alt="FAIRUZA" /></Link>
   <section className="auth-card">
    <div className="section-kicker">CREATE YOUR ACCOUNT</div><h1>Your world<br/><span>starts here.</span></h1>
    <p>Register with your email and mobile number. Both must be verified before activation. You must be at least 18.</p>
