@@ -13,7 +13,7 @@ export default function RegisterPage() {
   setBusy(true);
   try {
    const response=await fetch("/api/auth/register",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({email,phone,username,displayName,dateOfBirth,password})});
-   const data=await response.json(); setNotice(data.message||data.error||"Registration could not be completed.");
+   const data=await response.json(); if(response.ok){window.location.href="/verify?email="+encodeURIComponent(email);return;} setNotice(data.message||data.error||"Registration could not be completed.");
   } catch {setNotice("The registration service could not be reached. Please try again.");}
   finally {setBusy(false);}
  }
