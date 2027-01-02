@@ -32,7 +32,40 @@ export default function Home() {
           </div>
           <div className="hero-proof"><span className="proof-line" /><span>CREATE · CONNECT · DISCOVER · GROW</span></div>
         </div>
-        <div className="hero-art"><div className="orbital-emblem" aria-label="FAIRUZA values: Freedom, Ambition, Innovation, Relationships, Unity, Zeal and Achievement"><span className="orbital-core"><strong>FAIRUZA</strong><small>OUR VALUES</small></span><span className="meaning meaning-1" key="Freedom"><b>F</b><small>Freedom</small></span><span className="meaning meaning-2" key="Ambition"><b>A</b><small>Ambition</small></span><span className="meaning meaning-3" key="Innovation"><b>I</b><small>Innovation</small></span><span className="meaning meaning-4" key="Relationships"><b>R</b><small>Relationships</small></span><span className="meaning meaning-5" key="Unity"><b>U</b><small>Unity</small></span><span className="meaning meaning-6" key="Zeal"><b>Z</b><small>Zeal</small></span><span className="meaning meaning-7" key="Achievement"><b>A</b><small>Achievement</small></span><i /><b /></div></div>
+        <div className="hero-art" aria-label="FAIRUZA solar system and seven values">
+          <div className="orbital-emblem">
+            <span className="orbital-core"><strong>FAIRUZA</strong><small>OUR VALUES</small></span>
+            <span className="meaning meaning-1"><b aria-hidden="true" /><small>Freedom</small></span>
+            <span className="meaning meaning-2"><b aria-hidden="true" /><small>Ambition</small></span>
+            <span className="meaning meaning-3"><b aria-hidden="true" /><small>Innovation</small></span>
+            <span className="meaning meaning-4"><b aria-hidden="true" /><small>Relationships</small></span>
+            <span className="meaning meaning-5"><b aria-hidden="true" /><small>Unity</small></span>
+            <span className="meaning meaning-6"><b aria-hidden="true" /><small>Zeal</small></span>
+            <span className="meaning meaning-7"><b aria-hidden="true" /><small>Achievement</small></span>
+          </div>
+        </div>
+        <div className="cosmic-meteors" aria-hidden="true"><i /><i /><i /><i /></div>
+        <div className="earth-network" aria-hidden="true">
+          <div className="earth-glow" />
+          <svg viewBox="0 0 1440 300" preserveAspectRatio="none">
+            <defs>
+              <linearGradient id="earthArc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stopColor="#4b1016" stopOpacity="0"/><stop offset=".5" stopColor="#ff5962"/><stop offset="1" stopColor="#4b1016" stopOpacity="0"/></linearGradient>
+              <radialGradient id="earthFill"><stop offset="0" stopColor="#5c1119" stopOpacity=".38"/><stop offset="1" stopColor="#070707" stopOpacity="0"/></radialGradient>
+              <filter id="earthBlur"><feGaussianBlur stdDeviation="10"/></filter>
+            </defs>
+            <path className="earth-horizon" d="M-40 270 Q720 -170 1480 270 L1480 330 L-40 330Z" fill="url(#earthFill)"/>
+            <path className="earth-rim" d="M-40 270 Q720 -170 1480 270" fill="none" stroke="url(#earthArc)" strokeWidth="3"/>
+            <path className="earth-rim-soft" d="M-40 270 Q720 -170 1480 270" fill="none" stroke="#f33b49" strokeWidth="14" opacity=".22" filter="url(#earthBlur)"/>
+            <g className="earth-connections" fill="none" stroke="#e94350" strokeWidth="1.15">
+              <path d="M180 238 Q340 48 520 216"/><path d="M520 216 Q700 28 850 198"/><path d="M850 198 Q1040 50 1240 230"/>
+              <path d="M300 180 Q610 265 850 198"/><path d="M520 216 Q900 300 1240 230"/><path d="M180 238 Q720 10 1240 230"/>
+            </g>
+            <g className="earth-nodes">
+              <circle cx="180" cy="238" r="3"/><circle cx="300" cy="180" r="2.5"/><circle cx="520" cy="216" r="4"/><circle cx="700" cy="135" r="2.5"/><circle cx="850" cy="198" r="4"/><circle cx="1040" cy="145" r="2.5"/><circle cx="1240" cy="230" r="3"/>
+            </g>
+            <g className="earth-packets"><circle r="3"><animateMotion dur="5.5s" repeatCount="indefinite" path="M180 238 Q340 48 520 216"/></circle><circle r="2.6"><animateMotion dur="6.8s" begin="-2s" repeatCount="indefinite" path="M520 216 Q700 28 850 198"/></circle><circle r="2.8"><animateMotion dur="7.2s" begin="-3s" repeatCount="indefinite" path="M850 198 Q1040 50 1240 230"/></circle><circle r="2.5"><animateMotion dur="8s" begin="-1s" repeatCount="indefinite" path="M180 238 Q720 10 1240 230"/></circle></g>
+          </svg>
+        </div>
         <div className="hero-bottom"><span>01 / A CONNECTED WORLD</span><span>MADE FOR EVERY SIDE OF YOU</span><span>SCROLL TO DISCOVER ↓</span></div>
       </section>
 
