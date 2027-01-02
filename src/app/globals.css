@@ -693,3 +693,92 @@ footer .brand-logo{width:48px;height:48px}
  .earth-network{height:280px!important}
  .earth-globe{width:1050px!important;height:1050px!important;bottom:-850px!important}
 }
+
+
+/* Return to the original restrained FAIRUZA first-look hero.
+   Seven value labels use simple, quiet points — no Earth, icons or glow effects. */
+.hero{
+ min-height:690px!important;height:auto!important;
+ padding:112px clamp(22px,10vw,160px) 25px!important;
+ background:radial-gradient(ellipse at 77% 48%,#321013 0%,#16090a 24%,#070707 58%)!important;
+}
+.hero-content{position:relative!important;z-index:5!important;max-width:650px!important;margin:0!important}
+.hero h1{
+ font-size:clamp(53px,7.2vw,100px)!important;
+ line-height:1.04!important;letter-spacing:-.075em!important;
+ margin:34px 0 23px!important;max-width:650px!important;
+}
+.hero-copy{max-width:440px!important;font-size:14px!important;line-height:1.9!important}
+.hero-actions{display:flex!important;align-items:center!important;flex-direction:row!important;gap:27px!important;margin-top:30px!important}
+.hero-art{
+ position:absolute!important;width:min(42vw,530px)!important;aspect-ratio:1!important;
+ right:7%!important;top:9%!important;display:grid!important;place-items:center!important;
+ opacity:.95!important;z-index:3!important;
+}
+.orbital-emblem{
+ width:100%!important;height:100%!important;aspect-ratio:1!important;
+ border:1px solid #d52d3766!important;border-radius:50%!important;
+ background:radial-gradient(circle,#7c1c221c 0%,#2a0c0f08 45%,transparent 70%)!important;
+ box-shadow:0 0 35px #d52d3710,inset 0 0 35px #d52d3708!important;
+}
+.orbital-emblem:before{
+ content:""!important;position:absolute!important;inset:12%!important;
+ border:1px dotted #7e252b88!important;border-radius:50%!important;
+ box-shadow:none!important;
+}
+.orbital-emblem:after{
+ content:""!important;position:absolute!important;inset:27%!important;
+ border:1px solid #b82b3533!important;border-radius:50%!important;
+}
+.orbital-emblem .orbital-core{
+ position:absolute!important;left:50%!important;top:50%!important;
+ transform:translate(-50%,-50%)!important;width:34%!important;height:34%!important;
+ border:1px solid #a52a3155!important;border-radius:50%!important;
+ background:radial-gradient(circle,#53151c 0%,#19090b 68%,#0b0708 100%)!important;
+ box-shadow:0 0 35px #e52c351b,inset 0 0 24px #e52c3510!important;
+ display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;
+}
+.orbital-core strong{font:800 clamp(17px,2vw,26px) Manrope,sans-serif!important;letter-spacing:.12em!important;color:#f5eeee!important;text-shadow:none!important}
+.orbital-core small{font-size:6px!important;letter-spacing:.28em!important;color:#b98a8b!important}
+.orbital-emblem .meaning{
+ position:absolute!important;z-index:4!important;min-width:74px!important;
+ display:flex!important;flex-direction:column!important;align-items:center!important;
+ justify-content:center!important;gap:7px!important;transform:translate(-50%,-50%)!important;
+ white-space:nowrap!important;text-align:center!important;
+}
+.orbital-emblem .meaning b{
+ display:block!important;position:relative!important;width:6px!important;height:6px!important;
+ min-width:6px!important;border:0!important;border-radius:50%!important;
+ background:#e84a53!important;box-shadow:none!important;
+}
+.orbital-emblem .meaning b:before,.orbital-emblem .meaning b:after{display:none!important;content:none!important}
+.orbital-emblem .meaning small{
+ font:600 9px 'DM Sans',sans-serif!important;letter-spacing:.08em!important;
+ color:#d7c7c8!important;text-shadow:none!important;
+}
+.meaning-1{left:50%!important;top:10%!important}
+.meaning-2{left:78%!important;top:25%!important}
+.meaning-3{left:84%!important;top:62%!important}
+.meaning-4{left:68%!important;top:84%!important}
+.meaning-5{left:32%!important;top:84%!important}
+.meaning-6{left:16%!important;top:62%!important}
+.meaning-7{left:22%!important;top:25%!important}
+.hero-orbit{display:block!important;opacity:1!important}
+.hero-bottom{left:clamp(22px,10vw,160px)!important;right:clamp(22px,10vw,160px)!important;z-index:6!important}
+@media(max-width:900px){
+ .hero{min-height:660px!important;padding-top:90px!important}
+ .hero-art{right:-8%!important;top:19%!important;width:48vw!important;opacity:.43!important}
+ .hero-content{max-width:570px!important}
+ .orbital-emblem .meaning{min-width:64px!important}
+ .orbital-emblem .meaning small{font-size:8px!important}
+}
+@media(max-width:560px){
+ .hero{min-height:700px!important;padding:88px 22px 25px!important}
+ .hero-art{width:78vw!important;right:-17%!important;top:33%!important;opacity:.3!important}
+ .hero h1{font-size:clamp(53px,13vw,72px)!important}
+ .hero-copy{max-width:340px!important;font-size:13px!important}
+ .hero-actions{align-items:flex-start!important;flex-direction:column!important;gap:19px!important}
+ .hero-bottom{left:22px!important;right:22px!important;gap:10px!important;flex-wrap:wrap!important;font-size:7px!important}
+ .orbital-emblem .meaning b{width:5px!important;height:5px!important;min-width:5px!important}
+ .orbital-emblem .meaning small{font-size:7px!important}
+}
