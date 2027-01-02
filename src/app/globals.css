@@ -316,3 +316,14 @@ footer .brand-logo{width:48px;height:48px}
   stroke-linejoin:round!important;
   filter:drop-shadow(0 0 7px #e23d4b33)!important;
 }
+
+
+/* Improve continent visibility: warm illuminated land, not dark cut-out shapes. */
+.earth-continents path{
+  fill:#a94750!important;
+  fill-opacity:.48!important;
+  stroke:#f07880!important;
+  stroke-opacity:.48!important;
+  stroke-width:1.35!important;
+  filter:drop-shadow(0 0 8px #f04a5844)!important;
+}
