@@ -171,3 +171,35 @@ footer .brand-logo{width:48px;height:48px}
  .orbital-emblem .meaning small{font-size:7px!important}
  .orbital-emblem .meaning b{width:7px!important;height:7px!important;min-width:7px!important}
 }
+
+
+/* Eight evenly spaced orbital positions: seven labelled values plus one free dot. */
+.orbital-emblem .meaning{min-width:92px!important;gap:8px!important;transform:translate(-50%,-50%)!important}
+.orbital-emblem .meaning b{
+ display:block!important;width:9px!important;height:9px!important;min-width:9px!important;
+ border:0!important;border-radius:50%!important;background:#ff737b!important;
+ color:transparent!important;font-size:0!important;line-height:0!important;
+ box-shadow:0 0 8px 2px #ff5965aa,0 0 18px 4px #e3313b66!important;
+}
+.orbital-emblem .meaning b:before,.orbital-emblem .meaning b:after{display:none!important;content:none!important}
+.orbital-emblem .meaning small{display:block!important;font-size:10px!important;line-height:1.25!important;white-space:nowrap!important}
+.meaning-1{left:50%!important;top:10%!important}
+.meaning-2{left:78.3%!important;top:21.7%!important}
+.meaning-3{left:78.3%!important;top:78.3%!important}
+.meaning-4{left:50%!important;top:90%!important}
+.meaning-5{left:21.7%!important;top:78.3%!important}
+.meaning-6{left:10%!important;top:50%!important}
+.meaning-7{left:21.7%!important;top:21.7%!important}
+.orbital-emblem > b{right:8.5%!important;top:50%!important;width:9px!important;height:9px!important;border-radius:50%!important;background:#ff737b!important;box-shadow:0 0 8px 2px #ff5965aa,0 0 18px 4px #e3313b66!important}
+@media(max-width:900px){
+ .orbital-emblem .meaning{min-width:72px!important;gap:5px!important}
+ .orbital-emblem .meaning small{font-size:8px!important}
+ .orbital-emblem .meaning b{width:8px!important;height:8px!important;min-width:8px!important}
+ .orbital-emblem > b{width:8px!important;height:8px!important}
+}
+@media(max-width:560px){
+ .orbital-emblem .meaning{min-width:58px!important;gap:4px!important}
+ .orbital-emblem .meaning small{font-size:7px!important}
+ .orbital-emblem .meaning b{width:7px!important;height:7px!important;min-width:7px!important}
+ .orbital-emblem > b{width:7px!important;height:7px!important}
+}
