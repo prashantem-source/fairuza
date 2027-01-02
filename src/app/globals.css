@@ -304,3 +304,15 @@ footer .brand-logo{width:48px;height:48px}
  .orbital-emblem .meaning b{width:6px!important;height:6px!important;min-width:6px!important}
  .earth-network{height:205px!important;opacity:.5!important}
 }
+
+
+/* Low-contrast continent silhouettes inside the curved Earth. */
+.earth-continents path{
+  fill:#8f343d!important;
+  fill-opacity:.20!important;
+  stroke:#d85a63!important;
+  stroke-opacity:.26!important;
+  stroke-width:1.15!important;
+  stroke-linejoin:round!important;
+  filter:drop-shadow(0 0 7px #e23d4b33)!important;
+}
