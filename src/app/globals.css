@@ -17,3 +17,14 @@ footer{border-top:1px solid #242020;padding:25px clamp(20px,6vw,96px);display:fl
 
 /* Official FAIRUZA emblem: use the supplied master artwork without a separate wordmark. */
 .brand-logo{display:block;width:58px;height:58px;object-fit:contain;flex:none}.footer-brand-logo{width:43px;height:43px}.hero-art{width:min(38vw,470px);aspect-ratio:1;right:7%;top:12%;display:grid;place-items:center;opacity:1}.hero-logo{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 0 28px #e52c3540)}.auth-brand-logo{width:74px;height:74px;margin:0 auto 24px}.auth-page>.brand{display:flex;justify-content:center;align-items:center}.topbar .brand{gap:0}footer .brand{gap:0}@media(max-width:560px){.brand-logo{width:48px;height:48px}.footer-brand-logo{width:39px;height:39px}.hero-art{width:78vw;right:-12%;top:34%;opacity:.48}.auth-brand-logo{width:68px;height:68px}}
+
+
+/* Final brand asset: show the supplied emblem alone, never the temporary F/wordmark. */
+.topbar .brand,.topbar .brand-logo{display:block;flex:none}
+.brand-logo{width:62px;height:62px;object-fit:contain;object-position:center}
+.topbar .brand-logo{width:62px;height:62px}
+footer .brand-logo{width:48px;height:48px}
+.hero-art{position:absolute;z-index:1;width:min(40vw,520px);aspect-ratio:1;right:6%;top:8%;display:block;opacity:1;pointer-events:none}
+.hero-logo{display:block;width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 0 26px #e52c3540)}
+@media(max-width:900px){.hero-art{right:-4%;top:22%;width:48vw;opacity:.95}}
+@media(max-width:560px){.topbar .brand-logo{width:54px;height:54px}.hero-art{width:78vw;right:-12%;top:36%;opacity:.5}}

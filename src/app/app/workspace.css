@@ -6,3 +6,10 @@
 /* Official FAIRUZA emblem only; no text wordmark beside it. */
 .workspace-brand{display:flex;align-items:center;justify-content:center;padding:0 9px 24px;letter-spacing:0}.workspace-brand-logo{width:76px;height:76px;object-fit:contain;display:block;flex:none}
 @media(max-width:760px){.workspace-brand{justify-content:flex-start;padding:0 4px 12px}.workspace-brand-logo{width:52px;height:52px}}
+
+
+/* Final brand asset: emblem only. */
+.workspace-brand{display:flex;align-items:center;justify-content:center;padding:0 9px 24px;letter-spacing:0}
+.workspace-brand-logo{width:86px;height:86px;object-fit:contain;display:block;flex:none}
+.workspace-welcome:after{content:none}
+@media(max-width:760px){.workspace-brand{justify-content:flex-start;padding:0 4px 12px}.workspace-brand-logo{width:58px;height:58px}}
