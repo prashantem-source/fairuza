@@ -70,3 +70,33 @@ footer .brand-logo{width:48px;height:48px}
 .meaning-7{left:18%;top:24%}
 @media(max-width:900px){.orbital-emblem .meaning b{width:23px;height:23px;font-size:10px}.orbital-emblem .meaning small{font-size:8px}.orbital-emblem .meaning{min-width:64px}}
 @media(max-width:560px){.hero-art{width:84vw;right:-16%;top:35%;opacity:.82}.orbital-emblem .orbital-core{width:32%;height:32%}.orbital-emblem .meaning b{width:20px;height:20px;font-size:9px}.orbital-emblem .meaning small{font-size:7px}.orbital-emblem .meaning{min-width:55px;gap:3px}.meaning-1{left:50%;top:8%}.meaning-2{left:82%;top:24%}.meaning-3{left:89%;top:61%}.meaning-4{left:68%;top:89%}.meaning-5{left:32%;top:89%}.meaning-6{left:11%;top:61%}.meaning-7{left:18%;top:24%}}
+
+
+/* FAIRUZA solar-system hero: seven planets orbit the central brand sun. */
+.hero-art{width:min(39vw,500px);right:5.5%;top:8%;opacity:1;display:grid;place-items:center}
+.orbital-emblem{width:100%;height:100%;aspect-ratio:1;border:1px solid #e34a526e;border-radius:50%;position:relative;overflow:visible;isolation:isolate;
+ background:radial-gradient(circle at 50% 50%,#7b17231c 0%,#1b090c08 48%,transparent 72%);
+ box-shadow:0 0 65px #e3313b18,inset 0 0 50px #e3313b0b}
+.orbital-emblem:before{inset:12%;border:1px dashed #e34a5255}
+.orbital-emblem:after{inset:27%;border:1px solid #e34a5238}
+.orbital-emblem .orbital-core{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:30%;height:30%;border-radius:50%;z-index:5;
+ background:radial-gradient(circle at 38% 30%,#9e2832 0%,#4b1119 34%,#12090b 76%);
+ border:1px solid #e85b6266;box-shadow:0 0 26px #e3313b55,0 0 70px #e3313b25,inset 0 0 20px #ff7b8022}
+.orbital-core strong{font-size:clamp(15px,1.65vw,23px);letter-spacing:.12em;color:#fff}
+.orbital-core small{font-size:6px;letter-spacing:.28em;color:#eaa0a3}
+.orbital-emblem .meaning{position:absolute;z-index:6;min-width:76px;gap:5px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;transform:translate(-50%,-50%);white-space:nowrap}
+.orbital-emblem .meaning b{position:relative;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;border:1px solid #ff7379;
+ background:radial-gradient(circle at 35% 28%,#ff8b8f 0%,#d52d39 22%,#6b111b 62%,#16080a 100%);
+ color:#fff;font:700 13px Manrope,sans-serif;box-shadow:0 0 12px #f13e4c88,0 0 25px #e3313b33,inset -4px -5px 9px #080405}
+.orbital-emblem .meaning b:after{content:"";position:absolute;top:5px;left:7px;width:7px;height:4px;border-radius:50%;background:#ffffff99;filter:blur(1px)}
+.orbital-emblem .meaning small{font:600 10px 'DM Sans',sans-serif;letter-spacing:.02em;color:#fff;text-shadow:0 1px 7px #000,0 0 12px #e3313b55}
+.meaning-1{left:50%;top:10%}
+.meaning-2{left:78%;top:23%}
+.meaning-3{left:82%;top:67%}
+.meaning-4{left:63%;top:88%}
+.meaning-5{left:31%;top:88%}
+.meaning-6{left:18%;top:67%}
+.meaning-7{left:22%;top:23%}
+.orbital-emblem > i,.orbital-emblem > b{z-index:3;width:5px;height:5px;background:#ff8589;box-shadow:0 0 12px #ff4b52}
+@media(max-width:900px){.hero-art{width:48vw;right:1%;top:19%}.orbital-emblem .meaning{min-width:62px}.orbital-emblem .meaning b{width:27px;height:27px;font-size:11px}.orbital-emblem .meaning small{font-size:8px}}
+@media(max-width:560px){.hero-art{width:82vw;right:-13%;top:37%;opacity:.9}.orbital-emblem .meaning{min-width:54px;gap:3px}.orbital-emblem .meaning b{width:22px;height:22px;font-size:9px}.orbital-emblem .meaning small{font-size:7px}.orbital-core strong{font-size:13px}.orbital-core small{font-size:5px}}
