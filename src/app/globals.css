@@ -100,11 +100,3 @@ footer .brand-logo{width:48px;height:48px}
 .orbital-emblem > i,.orbital-emblem > b{z-index:3;width:5px;height:5px;background:#ff8589;box-shadow:0 0 12px #ff4b52}
 @media(max-width:900px){.hero-art{width:48vw;right:1%;top:19%}.orbital-emblem .meaning{min-width:62px}.orbital-emblem .meaning b{width:27px;height:27px;font-size:11px}.orbital-emblem .meaning small{font-size:8px}}
 @media(max-width:560px){.hero-art{width:82vw;right:-13%;top:37%;opacity:.9}.orbital-emblem .meaning{min-width:54px;gap:3px}.orbital-emblem .meaning b{width:22px;height:22px;font-size:9px}.orbital-emblem .meaning small{font-size:7px}.orbital-core strong{font-size:13px}.orbital-core small{font-size:5px}}
-
-
-/* Replace acronym initials with elegant glowing star markers; keep value labels. */
-.orbital-emblem .meaning b{font-size:0!important;color:transparent!important;width:24px;height:24px;border:1px solid #ff747a;background:radial-gradient(circle at 35% 30%,#ffb1b4 0%,#ef5962 22%,#9b1d29 58%,#1a080b 100%);box-shadow:0 0 13px #f13e4c99,0 0 27px #e3313b44,inset -3px -4px 8px #080405}
-.orbital-emblem .meaning b:before{content:"✦";position:absolute;inset:0;display:grid;place-items:center;color:#fff;font:700 12px Manrope,sans-serif;text-shadow:0 0 8px #fff}
-.orbital-emblem .meaning b:after{display:none}
-@media(max-width:900px){.orbital-emblem .meaning b{width:21px;height:21px}.orbital-emblem .meaning b:before{font-size:10px}}
-@media(max-width:560px){.orbital-emblem .meaning b{width:18px;height:18px}.orbital-emblem .meaning b:before{font-size:9px}}
