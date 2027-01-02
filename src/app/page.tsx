@@ -32,7 +32,7 @@ export default function Home() {
           </div>
           <div className="hero-proof"><span className="proof-line" /><span>CREATE · CONNECT · DISCOVER · GROW</span></div>
         </div>
-        <div className="hero-art"><div className="orbital-emblem" aria-hidden="true"><span className="orbital-core" /><i /><b /></div></div>
+        <div className="hero-art"><div className="orbital-emblem" aria-label="FAIRUZA values: Freedom, Ambition, Innovation, Relationships, Unity, Zeal and Achievement"><span className="orbital-core"><strong>FAIRUZA</strong><small>OUR VALUES</small></span><span className="meaning meaning-1" key="Freedom"><b>F</b><small>Freedom</small></span><span className="meaning meaning-2" key="Ambition"><b>A</b><small>Ambition</small></span><span className="meaning meaning-3" key="Innovation"><b>I</b><small>Innovation</small></span><span className="meaning meaning-4" key="Relationships"><b>R</b><small>Relationships</small></span><span className="meaning meaning-5" key="Unity"><b>U</b><small>Unity</small></span><span className="meaning meaning-6" key="Zeal"><b>Z</b><small>Zeal</small></span><span className="meaning meaning-7" key="Achievement"><b>A</b><small>Achievement</small></span><i /><b /></div></div>
         <div className="hero-bottom"><span>01 / A CONNECTED WORLD</span><span>MADE FOR EVERY SIDE OF YOU</span><span>SCROLL TO DISCOVER ↓</span></div>
       </section>
 
