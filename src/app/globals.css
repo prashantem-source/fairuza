@@ -977,3 +977,13 @@ footer .brand-logo{width:48px;height:48px}
  .orbital-emblem .meaning small{font-size:8px!important}
  .orbital-emblem .meaning b{width:5px!important;height:5px!important;min-width:5px!important;flex-basis:5px!important}
 }
+
+
+/* Place all seven value markers on the outer orbital track with equal angular spacing. */
+.meaning-1{left:50%!important;top:5%!important}
+.meaning-2{left:85.2%!important;top:19.9%!important}
+.meaning-3{left:94.9%!important;top:59.8%!important}
+.meaning-4{left:69.5%!important;top:90.5%!important}
+.meaning-5{left:30.5%!important;top:90.5%!important}
+.meaning-6{left:5.1%!important;top:59.8%!important}
+.meaning-7{left:14.8%!important;top:19.9%!important}
