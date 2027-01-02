@@ -782,3 +782,69 @@ footer .brand-logo{width:48px;height:48px}
  .orbital-emblem .meaning b{width:5px!important;height:5px!important;min-width:5px!important}
  .orbital-emblem .meaning small{font-size:7px!important}
 }
+
+
+/* Refine the seven-value orbit: exact radial spacing and clearer typography. */
+.hero-art{
+ width:min(44vw,570px)!important;
+ right:6.5%!important;
+ top:7%!important;
+}
+.orbital-emblem{
+ position:relative!important;
+ overflow:visible!important;
+}
+.orbital-emblem .orbital-core{
+ width:38%!important;height:38%!important;
+}
+.orbital-core strong{
+ font-size:clamp(23px,2.45vw,34px)!important;
+ letter-spacing:.105em!important;
+ line-height:1!important;
+}
+.orbital-core small{
+ margin-top:7px!important;
+ font-size:8px!important;
+ letter-spacing:.25em!important;
+}
+.orbital-emblem .meaning{
+ width:112px!important;min-width:112px!important;
+ gap:9px!important;
+}
+.orbital-emblem .meaning b{
+ width:7px!important;height:7px!important;min-width:7px!important;
+ flex:0 0 7px!important;
+ background:#ed4b55!important;
+ border-radius:50%!important;
+ box-shadow:none!important;
+}
+.orbital-emblem .meaning small{
+ display:block!important;
+ font-size:12px!important;
+ font-weight:600!important;
+ letter-spacing:.025em!important;
+ line-height:1.25!important;
+ color:#e8dcdd!important;
+}
+/* Seven evenly spaced positions on one shared circular path. */
+.meaning-1{left:50%!important;top:10%!important}
+.meaning-2{left:81%!important;top:22%!important}
+.meaning-3{left:89%!important;top:59%!important}
+.meaning-4{left:68%!important;top:86%!important}
+.meaning-5{left:32%!important;top:86%!important}
+.meaning-6{left:11%!important;top:59%!important}
+.meaning-7{left:19%!important;top:22%!important}
+@media(max-width:900px){
+ .hero-art{width:48vw!important;right:-4%!important;top:15%!important}
+ .orbital-core strong{font-size:clamp(20px,2.7vw,29px)!important}
+ .orbital-emblem .meaning{width:88px!important;min-width:88px!important}
+ .orbital-emblem .meaning small{font-size:10px!important}
+}
+@media(max-width:560px){
+ .hero-art{width:78vw!important;right:-12%!important;top:36%!important}
+ .orbital-core strong{font-size:23px!important}
+ .orbital-core small{font-size:6px!important}
+ .orbital-emblem .meaning{width:72px!important;min-width:72px!important;gap:6px!important}
+ .orbital-emblem .meaning small{font-size:8px!important}
+ .orbital-emblem .meaning b{width:5px!important;height:5px!important;min-width:5px!important;flex-basis:5px!important}
+}
