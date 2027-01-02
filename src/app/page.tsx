@@ -65,6 +65,16 @@ export default function Home() {
             <ellipse cx="720" cy="318" rx="650" ry="275" fill="url(#globeSurface)" stroke="url(#globeRim)" strokeWidth="2.2"/>
             <ellipse className="earth-rim-soft" cx="720" cy="318" rx="650" ry="275" fill="none" stroke="#f04450" strokeWidth="12" opacity=".18" filter="url(#globeGlow)"/>
             <g clipPath="url(#globeClip)" className="earth-grid">
+              <g className="earth-continents">
+                {/* Subtle stylised landmasses, deliberately abstract rather than map labels. */}
+                <path d="M190 205l34-25 28 5 17-18 31 7 14 21 29 7 18 28-12 22-24 6-13 26-22 5-12 29-24-4-11-25-25-9-5-28-25-14-9-33z"/>
+                <path d="M350 286l25 8 19 24-8 29 13 23-8 31-18 17-7 36-17 25-14-18 2-34-16-28 7-34-11-24 8-30z"/>
+                <path d="M610 180l28-17 38 4 18 16 35-5 22 16 35-4 29 21 37 4 16 22-18 19-35-5-17 18-32-3-16 24-26-8-22 13-20-12-24 8-20-20-29 4-16-22-31-4-12-27 17-21-8-21z"/>
+                <path d="M740 282l28-12 30 12 15 25-5 32-17 22-9 35-22 28-19-16-7-32-18-22 4-37-13-19z"/>
+                <path d="M1000 200l35-18 36 8 20 22 34 5 18 25-15 18-29-7-17 16-30-5-19-20-28 2-17-20z"/>
+                <path d="M1110 285l26-10 22 14 6 26-18 19-7 29-22 10-16-23 5-27-12-20z"/>
+                <path d="M500 135l18-9 19 7-3 15-22 6z M890 130l16-8 15 10-8 13-18-2z"/>
+              </g>
               <path d="M70 318H1370 M130 235Q720 370 1310 235 M220 155Q720 305 1220 155 M330 80Q720 215 1110 80" />
               <path d="M720 40Q440 150 440 590 M720 40Q570 150 570 590 M720 40Q870 150 870 590 M720 40Q1000 150 1000 590" />
               <g className="earth-connections">
