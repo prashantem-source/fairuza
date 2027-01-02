@@ -14,7 +14,7 @@ export default function Home() {
     <main>
       <header className="topbar">
         <Link className="brand" href="/" aria-label="FAIRUZA home">
-          <span className="brand-mark">F</span><span>FAIRUZA</span>
+          <span className="brand-mark brand-seal"><span>FAIRUZA</span></span>
         </Link>
         <nav aria-label="Main navigation">{nav.map((item) => <Link key={item} href="#experience">{item}</Link>)}</nav>
         <div className="top-actions"><Link className="login-link" href="/login">Log in</Link><Link className="nav-cta" href="/register">Join FAIRUZA <span>↗</span></Link></div>
@@ -49,25 +49,26 @@ export default function Home() {
           <div className="earth-globe">
             <div className="earth-globe-texture" />
             <div className="earth-atmosphere" />
-            <svg className="earth-route-layer" viewBox="0 0 600 600">
-              <defs>
-                <filter id="routeGlow"><feGaussianBlur stdDeviation="3" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-              </defs>
+            <svg className="earth-route-layer" viewBox="0 0 1200 600">
+              <defs><filter id="routeGlow"><feGaussianBlur stdDeviation="3.5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
               <g className="earth-routes" filter="url(#routeGlow)">
-                <path d="M155 215 Q260 115 345 235"/>
-                <path d="M345 235 Q420 170 485 275"/>
-                <path d="M155 215 Q205 340 300 390"/>
-                <path d="M300 390 Q405 420 485 275"/>
-                <path d="M345 235 Q365 320 300 390"/>
+                <path d="M110 330 Q235 160 365 290"/><path d="M365 290 Q500 130 610 250"/>
+                <path d="M610 250 Q760 120 875 285"/><path d="M875 285 Q1010 190 1100 350"/>
+                <path d="M365 290 Q440 420 520 470"/><path d="M520 470 Q680 520 760 390"/>
+                <path d="M760 390 Q880 300 990 470"/><path d="M610 250 Q650 350 760 390"/>
+                <path d="M110 330 Q280 460 520 470"/><path d="M875 285 Q890 390 990 470"/>
               </g>
               <g className="earth-route-points">
-                <circle cx="155" cy="215" r="4"/><circle cx="345" cy="235" r="4"/>
-                <circle cx="485" cy="275" r="4"/><circle cx="300" cy="390" r="4"/>
+                <circle cx="110" cy="330" r="5"/><circle cx="365" cy="290" r="5"/><circle cx="610" cy="250" r="5"/>
+                <circle cx="875" cy="285" r="5"/><circle cx="1100" cy="350" r="5"/><circle cx="520" cy="470" r="5"/>
+                <circle cx="760" cy="390" r="5"/><circle cx="990" cy="470" r="5"/>
               </g>
               <g className="earth-travel-lights">
-                <circle r="3"><animateMotion dur="7s" repeatCount="indefinite" path="M155 215 Q260 115 345 235"/></circle>
-                <circle r="2.5"><animateMotion dur="8s" begin="-3s" repeatCount="indefinite" path="M345 235 Q420 170 485 275"/></circle>
-                <circle r="2.5"><animateMotion dur="9s" begin="-5s" repeatCount="indefinite" path="M155 215 Q205 340 300 390"/></circle>
+                <circle r="4"><animateMotion dur="7s" repeatCount="indefinite" path="M110 330 Q235 160 365 290"/></circle>
+                <circle r="3.5"><animateMotion dur="8s" begin="-2s" repeatCount="indefinite" path="M365 290 Q500 130 610 250"/></circle>
+                <circle r="3.5"><animateMotion dur="9s" begin="-4s" repeatCount="indefinite" path="M610 250 Q760 120 875 285"/></circle>
+                <circle r="3.5"><animateMotion dur="8s" begin="-5s" repeatCount="indefinite" path="M875 285 Q1010 190 1100 350"/></circle>
+                <circle r="3"><animateMotion dur="10s" begin="-3s" repeatCount="indefinite" path="M365 290 Q440 420 520 470"/></circle>
               </g>
             </svg>
           </div>
@@ -88,7 +89,7 @@ export default function Home() {
       </section>
 
       <section className="closing"><div className="section-kicker">YOUR NEXT CHAPTER STARTS HERE</div><h2>Find your world.<br /><em>Make it yours.</em></h2><Link className="primary-button" href="/register">Get started with FAIRUZA <span>↗</span></Link></section>
-      <footer><Link className="brand" href="/"><span className="brand-mark">F</span><span>FAIRUZA</span></Link><span>© {new Date().getFullYear()} FAIRUZA. Built for everyone.</span><div><Link href="/login">Log in</Link><Link href="mailto:hello@fairuza.com">Contact</Link></div></footer>
+      <footer><Link className="brand" href="/"><span className="brand-mark brand-seal"><span>FAIRUZA</span></span></Link><span>© {new Date().getFullYear()} FAIRUZA. Built for everyone.</span><div><Link href="/login">Log in</Link><Link href="mailto:hello@fairuza.com">Contact</Link></div></footer>
     </main>
   );
 }
