@@ -14,7 +14,7 @@ export default function Home() {
     <main>
       <header className="topbar">
         <Link className="brand" href="/" aria-label="FAIRUZA home">
-          <span className="brand-mark brand-seal"><span>FAIRUZA</span></span>
+          <span className="brand-wordmark">FAIRUZA</span>
         </Link>
         <nav aria-label="Main navigation">{nav.map((item) => <Link key={item} href="#experience">{item}</Link>)}</nav>
         <div className="top-actions"><Link className="login-link" href="/login">Log in</Link><Link className="nav-cta" href="/register">Join FAIRUZA <span>↗</span></Link></div>
