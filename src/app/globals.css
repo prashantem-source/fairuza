@@ -50,3 +50,23 @@ footer .brand-logo{width:48px;height:48px}
 .meaning-7{top:48%;left:-19%;transform:translateX(-10%)}
 @media(max-width:900px){.meaning small{font-size:8px}.meaning b{width:22px;height:22px}.meaning-2,.meaning-3{right:-12%}.meaning-5,.meaning-6{left:-12%}.meaning-7{left:-23%}}
 @media(max-width:560px){.hero-art{width:84vw;right:-16%;top:35%;opacity:.72}.orbital-emblem{width:100%}.meaning small{font-size:7px}.meaning b{width:19px;height:19px;font-size:10px}.meaning-1{top:4%}.meaning-2{right:-14%;top:23%}.meaning-3{right:-14%;top:67%}.meaning-4{bottom:3%}.meaning-5{left:-14%;top:67%}.meaning-6{left:-14%;top:23%}.meaning-7{left:-24%;top:47%}}
+
+
+/* Refined circular layout: keep the seven values on the orbital perimeter. */
+.orbital-emblem{position:relative;overflow:visible}
+.orbital-emblem > i,.orbital-emblem > b{position:absolute;width:6px;height:6px;border-radius:50%;background:#f0525b;box-shadow:0 0 14px #ff4b52;z-index:1}
+.orbital-emblem > i{top:12%;left:48%}
+.orbital-emblem > b{right:10%;top:49%}
+.orbital-emblem .orbital-core{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:34%;height:34%;aspect-ratio:1;border:1px solid #a52a3155;background:radial-gradient(circle,#53151c 0%,#19090b 68%,#0b0708 100%);box-shadow:0 0 55px #e52c3530,inset 0 0 30px #e52c351c;border-radius:50%;z-index:2}
+.orbital-emblem .meaning{position:absolute;z-index:4;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;min-width:74px;transform:translate(-50%,-50%);white-space:nowrap;text-align:center}
+.orbital-emblem .meaning b{position:static;width:27px;height:27px;border:1px solid #ed5159;border-radius:50%;display:grid;place-items:center;background:linear-gradient(145deg,#2a0d10,#090707);color:#ff7b80;font:700 12px Manrope,sans-serif;box-shadow:0 0 16px #e3313b40}
+.orbital-emblem .meaning small{font:600 9px 'DM Sans',sans-serif;letter-spacing:.04em;color:#f0dede}
+.meaning-1{left:50%;top:8%}
+.meaning-2{left:82%;top:24%}
+.meaning-3{left:89%;top:61%}
+.meaning-4{left:68%;top:89%}
+.meaning-5{left:32%;top:89%}
+.meaning-6{left:11%;top:61%}
+.meaning-7{left:18%;top:24%}
+@media(max-width:900px){.orbital-emblem .meaning b{width:23px;height:23px;font-size:10px}.orbital-emblem .meaning small{font-size:8px}.orbital-emblem .meaning{min-width:64px}}
+@media(max-width:560px){.hero-art{width:84vw;right:-16%;top:35%;opacity:.82}.orbital-emblem .orbital-core{width:32%;height:32%}.orbital-emblem .meaning b{width:20px;height:20px;font-size:9px}.orbital-emblem .meaning small{font-size:7px}.orbital-emblem .meaning{min-width:55px;gap:3px}.meaning-1{left:50%;top:8%}.meaning-2{left:82%;top:24%}.meaning-3{left:89%;top:61%}.meaning-4{left:68%;top:89%}.meaning-5{left:32%;top:89%}.meaning-6{left:11%;top:61%}.meaning-7{left:18%;top:24%}}
