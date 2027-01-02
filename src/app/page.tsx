@@ -83,13 +83,13 @@ export default function Home() {
               <path d="M720 40Q440 150 440 590 M720 40Q570 150 570 590 M720 40Q870 150 870 590 M720 40Q1000 150 1000 590" />
               <g className="earth-connections">
                 {/* Routes terminate at illuminated land hubs. */}
-                <path d="M190 205 Q350 95 530 238"/>
-                <path d="M530 238 Q620 130 700 170"/>
-                <path d="M700 170 Q790 125 860 210"/>
-                <path d="M860 210 Q1010 120 1120 190"/>
-                <path d="M700 170 Q760 255 900 285"/>
-                <path d="M530 238 Q470 300 390 390"/>
-                <path d="M860 210 Q1010 280 1120 390"/>
+                <path d="M270 190 Q470 95 700 180"/>
+                <path d="M700 180 Q820 135 960 215"/>
+                <path d="M960 215 Q1040 180 1110 220"/>
+                <path d="M700 180 Q735 275 710 365"/>
+                <path d="M270 190 Q330 285 390 390"/>
+                <path d="M960 215 Q900 310 760 370"/>
+                <path d="M960 215 Q1050 285 1120 390"/>
               </g>
               <g className="earth-nodes">
                 <circle cx="190" cy="205" r="3"/><circle cx="530" cy="238" r="3.5"/><circle cx="700" cy="170" r="3.5"/>
