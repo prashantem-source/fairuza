@@ -203,3 +203,48 @@ footer .brand-logo{width:48px;height:48px}
  .orbital-emblem .meaning b{width:7px!important;height:7px!important;min-width:7px!important}
  .orbital-emblem > b{width:7px!important;height:7px!important}
 }
+
+
+/* Cosmic FAIRUZA homepage: restrained star points, falling meteors and living Earth network. */
+.hero{isolation:isolate}
+.hero-content,.hero-art,.hero-bottom{z-index:3}
+.hero-art{z-index:4}
+.orbital-emblem .meaning{min-width:86px!important;gap:7px!important}
+.orbital-emblem .meaning b{
+  width:8px!important;height:8px!important;min-width:8px!important;
+  border:0!important;border-radius:1px!important;
+  background:linear-gradient(135deg,#fff 0%,#fff 24%,#ff9aa0 48%,#e52c35 100%)!important;
+  clip-path:polygon(50% 0%,61% 37%,100% 50%,61% 63%,50% 100%,39% 63%,0 50%,39% 37%)!important;
+  box-shadow:0 0 8px #ff6872,0 0 18px #e52c3580!important;
+  animation:valueTwinkle 3.8s ease-in-out infinite;
+}
+.orbital-emblem .meaning:nth-of-type(3) b{animation-delay:-.8s}
+.orbital-emblem .meaning:nth-of-type(4) b{animation-delay:-1.6s}
+.orbital-emblem .meaning:nth-of-type(5) b{animation-delay:-2.4s}
+.orbital-emblem .meaning:nth-of-type(6) b{animation-delay:-1.2s}
+.orbital-emblem .meaning:nth-of-type(7) b{animation-delay:-2s}
+.orbital-emblem .meaning:nth-of-type(8) b{animation-delay:-.4s}
+@keyframes valueTwinkle{0%,100%{transform:scale(.82);filter:brightness(.85)}50%{transform:scale(1.22);filter:brightness(1.5)}}
+.earth-network{position:absolute;z-index:1;left:0;right:0;bottom:8px;height:260px;pointer-events:none;overflow:hidden;opacity:.88;mask-image:linear-gradient(to bottom,transparent 0%,#000 22%,#000 100%)}
+.earth-network svg{width:100%;height:100%;display:block;overflow:visible}
+.earth-glow{position:absolute;left:15%;right:15%;bottom:-100px;height:280px;border-radius:50%;background:radial-gradient(ellipse,#e52c3529 0%,#7d151c12 42%,transparent 72%);filter:blur(22px)}
+.earth-rim{filter:drop-shadow(0 0 7px #ff4c57);stroke-dasharray:14 9;animation:earthRimFlow 18s linear infinite}
+.earth-rim-soft{animation:earthPulse 5s ease-in-out infinite}
+.earth-connections path{stroke-dasharray:3 13;opacity:.58;animation:connectionFlow 11s linear infinite}
+.earth-connections path:nth-child(2n){animation-duration:14s;animation-direction:reverse;opacity:.42}
+.earth-nodes circle{fill:#ff737b;filter:drop-shadow(0 0 5px #ff3948);animation:nodePulse 3.6s ease-in-out infinite}
+.earth-nodes circle:nth-child(2n){animation-delay:-1.7s}
+.earth-packets circle{fill:#fff;filter:drop-shadow(0 0 5px #ff5964)}
+@keyframes connectionFlow{to{stroke-dashoffset:-160}}
+@keyframes earthRimFlow{to{stroke-dashoffset:-230}}
+@keyframes earthPulse{0%,100%{opacity:.14}50%{opacity:.32}}
+@keyframes nodePulse{0%,100%{opacity:.55}50%{opacity:1}}
+.cosmic-meteors{position:absolute;z-index:1;inset:0;overflow:hidden;pointer-events:none}
+.cosmic-meteors i{position:absolute;top:-12%;left:18%;width:110px;height:1.5px;opacity:0;transform:rotate(137deg);transform-origin:right center;background:linear-gradient(90deg,transparent,#ff4b55 65%,#fff);filter:drop-shadow(0 0 5px #ff3e49);animation:meteorFall 7.8s linear infinite}
+.cosmic-meteors i:nth-child(2){left:48%;animation-delay:-3.1s;animation-duration:9.2s;width:76px}
+.cosmic-meteors i:nth-child(3){left:82%;animation-delay:-5.4s;animation-duration:8.6s;width:94px}
+.cosmic-meteors i:nth-child(4){left:66%;animation-delay:-1.7s;animation-duration:11s;width:62px}
+@keyframes meteorFall{0%{transform:translate3d(0,-80px,0) rotate(137deg);opacity:0}8%{opacity:.75}24%{opacity:.55}35%,100%{transform:translate3d(-340px,430px,0) rotate(137deg);opacity:0}}
+@media(max-width:900px){.earth-network{height:220px;bottom:4px;opacity:.72}.hero-art{z-index:4}}
+@media(max-width:560px){.earth-network{height:180px;bottom:4px;opacity:.48}.cosmic-meteors i{width:60px}.orbital-emblem .meaning b{width:7px!important;height:7px!important;min-width:7px!important}}
+@media(prefers-reduced-motion:reduce){.orbital-emblem .meaning b,.earth-rim,.earth-rim-soft,.earth-connections path,.earth-nodes circle,.cosmic-meteors i{animation:none!important}.earth-packets{display:none}}
