@@ -66,37 +66,40 @@ export default function Home() {
             <ellipse className="earth-rim-soft" cx="720" cy="318" rx="650" ry="275" fill="none" stroke="#f04450" strokeWidth="12" opacity=".18" filter="url(#globeGlow)"/>
             <g clipPath="url(#globeClip)" className="earth-grid">
               <g className="earth-continents">
-                {/* Recognisable simplified world map: North/South America, Europe/Africa, Asia and Australia. */}
-                <path className="continent north-america" d="M145 205 L163 185 188 177 207 160 235 154 253 139 278 146 294 159 319 162 338 180 363 184 377 204 365 220 344 224 332 242 311 249 300 267 282 273 268 294 247 290 236 271 215 265 203 247 184 244 171 226 151 222 Z M285 276 L305 279 319 294 313 309 297 310 285 298 Z"/>
-                <path className="continent central-america" d="M300 268 L320 267 336 279 350 296 365 304 371 320 361 329 347 318 337 306 321 299 311 285 Z"/>
-                <path className="continent south-america" d="M365 320 L388 316 410 326 428 345 436 367 430 391 419 413 414 440 400 465 392 495 376 520 361 506 354 480 345 456 341 431 328 408 329 384 340 363 345 342 Z"/>
-                <path className="continent europe" d="M650 177 L670 164 692 168 706 158 729 164 741 177 762 175 777 188 769 202 750 205 739 218 720 214 706 225 690 214 674 218 661 203 646 198 Z"/>
-                <path className="continent africa" d="M688 225 L711 216 738 222 760 238 772 262 765 288 753 314 744 344 726 370 710 394 695 381 686 353 671 331 667 303 653 278 661 250 Z"/>
-                <path className="continent asia" d="M770 168 L795 151 826 153 847 142 878 148 899 137 929 145 951 138 979 150 1005 146 1031 160 1060 157 1084 173 1110 177 1132 194 1155 199 1173 218 1157 234 1134 232 1119 246 1094 240 1078 254 1055 247 1034 260 1012 249 992 260 971 245 947 251 928 234 907 241 888 224 865 226 849 209 829 216 813 199 791 204 778 189 Z"/>
-                <path className="continent india" d="M884 238 L907 239 924 255 929 276 918 296 906 315 894 302 887 280 876 263 Z"/>
-                <path className="continent southeast-asia" d="M1014 260 L1034 264 1048 281 1067 288 1075 304 1062 313 1046 301 1030 294 1018 280 Z M1081 310 L1098 314 1108 327 1100 338 1086 332 Z"/>
-                <path className="continent japan" d="M1159 251 L1168 257 1166 271 1157 279 1152 267 Z"/>
-                <path className="continent australia" d="M1081 371 L1106 358 1135 362 1159 378 1172 400 1160 423 1139 436 1115 431 1096 417 1082 397 Z"/>
-                <path className="continent greenland" d="M394 124 L416 108 440 111 453 129 446 151 426 164 405 154 391 139 Z"/>
-                <path className="continent madagascar" d="M763 371 L772 380 769 400 760 414 754 398 Z"/>
+                {/* Cleaner world silhouettes in a consistent equirectangular projection. */}
+                <path className="continent" d="M118 185 L142 160 176 150 198 129 231 125 254 105 286 111 307 127 335 133 357 154 382 163 397 183 382 201 357 204 342 222 317 226 302 247 279 253 260 274 237 267 224 246 202 241 184 221 160 218 143 201 Z M286 252 L307 252 326 266 341 286 357 299 366 317 354 326 338 315 322 298 306 286 294 269 Z"/>
+                <path className="continent" d="M358 315 L383 307 408 315 430 333 446 357 450 381 440 406 429 431 421 459 407 489 391 520 375 508 365 480 352 455 346 428 333 405 331 378 340 350 Z"/>
+                <path className="continent" d="M389 92 L414 75 445 78 464 96 459 122 439 141 413 139 394 119 Z"/>
+                <path className="continent" d="M632 173 L652 155 676 151 694 137 720 143 738 157 758 155 778 169 770 187 749 193 734 207 712 201 696 214 675 205 658 211 642 196 Z"/>
+                <path className="continent" d="M680 211 L706 202 735 210 759 229 773 255 768 282 756 309 744 339 725 367 708 391 693 376 683 350 668 328 663 299 650 275 657 246 Z"/>
+                <path className="continent" d="M770 164 L793 145 820 148 845 132 875 140 898 127 925 138 951 128 978 143 1004 137 1030 151 1057 148 1081 163 1108 168 1130 185 1158 190 1178 211 1162 229 1137 226 1119 243 1095 235 1075 250 1051 241 1030 255 1008 243 985 255 962 240 939 247 918 230 895 237 875 220 850 224 831 207 809 211 792 194 776 195 Z"/>
+                <path className="continent" d="M872 232 L895 229 915 243 927 263 922 283 910 302 897 295 887 274 876 255 Z"/>
+                <path className="continent" d="M1011 251 L1032 256 1049 273 1068 281 1081 298 1070 309 1053 300 1035 290 1019 274 Z M1085 309 L1101 314 1111 327 1102 338 1088 331 Z"/>
+                <path className="continent" d="M1156 246 L1167 253 1165 268 1156 276 1150 264 Z"/>
+                <path className="continent" d="M1080 367 L1105 353 1134 358 1160 375 1174 398 1161 421 1139 435 1114 430 1094 415 1080 394 Z"/>
+                <path className="continent" d="M759 365 L768 375 766 396 757 411 751 395 Z"/>
               </g>
               <path d="M70 318H1370 M130 235Q720 370 1310 235 M220 155Q720 305 1220 155 M330 80Q720 215 1110 80" />
               <path d="M720 40Q440 150 440 590 M720 40Q570 150 570 590 M720 40Q870 150 870 590 M720 40Q1000 150 1000 590" />
               <g className="earth-connections">
-                <path d="M190 266Q365 115 530 238T860 210T1250 265"/>
-                <path d="M300 180Q500 280 700 170T1120 190"/>
-                <path d="M460 290Q690 95 930 260T1190 220"/>
-                <path d="M220 225Q720 25 1210 230"/>
+                {/* Routes terminate at illuminated land hubs. */}
+                <path d="M190 205 Q350 95 530 238"/>
+                <path d="M530 238 Q620 130 700 170"/>
+                <path d="M700 170 Q790 125 860 210"/>
+                <path d="M860 210 Q1010 120 1120 190"/>
+                <path d="M700 170 Q760 255 900 285"/>
+                <path d="M530 238 Q470 300 390 390"/>
+                <path d="M860 210 Q1010 280 1120 390"/>
               </g>
               <g className="earth-nodes">
-                <circle cx="190" cy="266" r="3"/><circle cx="300" cy="180" r="2.5"/><circle cx="530" cy="238" r="3.5"/>
-                <circle cx="700" cy="170" r="3"/><circle cx="860" cy="210" r="3.5"/><circle cx="930" cy="260" r="2.5"/>
-                <circle cx="1120" cy="190" r="3"/><circle cx="1250" cy="265" r="3"/>
+                <circle cx="190" cy="205" r="3"/><circle cx="530" cy="238" r="3.5"/><circle cx="700" cy="170" r="3.5"/>
+                <circle cx="860" cy="210" r="3.5"/><circle cx="1120" cy="190" r="3.5"/><circle cx="900" cy="285" r="3"/>
+                <circle cx="390" cy="390" r="3"/><circle cx="1120" cy="390" r="3"/>
               </g>
               <g className="earth-packets">
-                <circle r="3"><animateMotion dur="7s" repeatCount="indefinite" path="M190 266Q365 115 530 238T860 210T1250 265"/></circle>
-                <circle r="2.7"><animateMotion dur="8.5s" begin="-2.8s" repeatCount="indefinite" path="M300 180Q500 280 700 170T1120 190"/></circle>
-                <circle r="2.6"><animateMotion dur="9s" begin="-4s" repeatCount="indefinite" path="M220 225Q720 25 1210 230"/></circle>
+                <circle r="3"><animateMotion dur="7s" repeatCount="indefinite" path="M190 205 Q350 95 530 238"/></circle>
+                <circle r="2.7"><animateMotion dur="8.5s" begin="-2.8s" repeatCount="indefinite" path="M700 170 Q790 125 860 210"/></circle>
+                <circle r="2.6"><animateMotion dur="9s" begin="-4s" repeatCount="indefinite" path="M860 210 Q1010 120 1120 190"/></circle>
               </g>
             </g>
           </svg>
